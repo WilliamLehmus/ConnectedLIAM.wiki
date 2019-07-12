@@ -2,7 +2,7 @@
 
 This wiki explains how to connect your LIAM diy lawnmower using wifi and a IoT phone app called Blynk. 
 There are two parts. If you only want to connect your lawnmower you only need to follow the guide for LIAM. 
-If you also want to connect your base station you have to follow that guide as well. 
+If you also want to connect your base station you have to follow that guide as well.
 
 Addon to LIAM diy lawnmower which adds wifi connectivity, remote monitoring and control. I´ve also created an additional mod that adds wifi to the base station for remote monitoring and control
 
@@ -11,22 +11,27 @@ GITHUB: https://github.com/sm6yvr/liam
 FACEBOOK: https://www.facebook.com/groups/319588508137220/ 
 PARTS STORE: microcutter.se
 
-Parts needed:
-a working Liam DIY Lawnmower running the original Liam Code on an arduino. This addon has been tested with the latest version 5.4
-A Node-MCU microcontroller.
-3 male to female dupont cables (standard arduino cables..)
-Software needed:
+### Parts needed:###
+1) a working Liam DIY Lawnmower running the original Liam Code on an arduino. This addon has been tested with the latest version 5.4
+2) A Node-MCU microcontroller.
+3) male to female dupont cables (standard arduino cables..)
 
-ESPcoms.ino. Put this in your Liam folder.
-Liam_ESP_addon.ino. Change the wifi details and add your Blynk token and then upload this to your ESP
-BLYNK phone app
-BLYNK arduino library (Found in library manager in Arduino IDE)
-Connections:
+## Software needed:## 
 
-NODE-MCU TX -> Morgan Shield Bluetooth RX
-NODE-MCU RX -> Morgan shield Bluetooth TX
-NODE-MCU GND -> Morgan shield GND.
-Modifications to original LIAM Code: A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
+1) ESPcoms.ino. Put this in your Liam folder.
+2) Liam_ESP_addon.ino. Change the wifi details and add your Blynk token and then upload this to your ESP
+3) BLYNK phone app
+4) BLYNK arduino library (Found in library manager in Arduino IDE)
+5) If you don't already know how to add support for NODE-MCU follow this guide:
+https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
+
+##Connections:##
+1) NODE-MCU TX -> Morgan Shield Bluetooth RX
+2) NODE-MCU RX -> Morgan shield Bluetooth TX
+3) NODE-MCU GND -> Morgan shield GND.
+
+##Modifications to original LIAM Code:## 
+A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
 
 MOVE THE COMMENTED SECTIONs BELOW TO RESPECTIVE PARTS
 
