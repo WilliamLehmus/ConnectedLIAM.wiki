@@ -25,12 +25,12 @@ PARTS STORE: microcutter.se
 5) If you don't already know how to add support for NODE-MCU follow this guide:
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 
-##Connections:
+## Connections:
 1) NODE-MCU TX -> Morgan Shield Bluetooth RX
 2) NODE-MCU RX -> Morgan shield Bluetooth TX
 3) NODE-MCU GND -> Morgan shield GND.
 
-##Modifications to original LIAM Code:
+## Modifications to original LIAM Code:
 A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
 
 Look in ESPcoms.ino file and follow the instructions. You need to copy some variables to global variable space
