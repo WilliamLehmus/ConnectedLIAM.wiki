@@ -5,7 +5,7 @@ Install the BLYNK library from the library manager in Arduino IDE
 ![](https://i.postimg.cc/85cBdHWc/library-manager-Arduino.png)
 
 
-Install the blynk app and add modules for either Liam only or also for the base station if you wanna 
+Install the blynk app and add modules for either Liam only or also for the base station if you want to
 connect the base station as well. The arduino code is already configured for the channels shown in the image below, but
 feel free to change the code as you need. 
 
