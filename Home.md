@@ -7,9 +7,9 @@ If you also want to connect your base station you have to follow that guide as w
 Addon to LIAM diy lawnmower which adds wifi connectivity, remote monitoring and control. I´ve also created an additional mod that adds wifi to the base station for remote monitoring and control
 
 This is a addon to Liam diy lawnmower found at: 
-GITHUB: https://github.com/sm6yvr/liam 
-FACEBOOK: https://www.facebook.com/groups/319588508137220/ 
-PARTS STORE: microcutter.se
+1) GITHUB: https://github.com/sm6yvr/liam 
+2) FACEBOOK: https://www.facebook.com/groups/319588508137220/ 
+3) PARTS STORE: microcutter.se
 
 ### Parts needed:
 1) a working Liam DIY Lawnmower running the original Liam Code on an arduino. This addon has been tested with the latest version 5.4
