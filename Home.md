@@ -30,10 +30,10 @@ https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 2) NODE-MCU RX -> Morgan shield Bluetooth TX
 3) NODE-MCU GND -> Morgan shield GND.
 
-##Modifications to original LIAM Code:## 
+##Modifications to original LIAM Code:
 A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
 
-MOVE THE COMMENTED SECTIONs BELOW TO RESPECTIVE PARTS
+### MOVE THE COMMENTED SECTIONs BELOW TO RESPECTIVE PARTS
 
 //PLACE THIS IF STATEMENT IN VOID LOOP if ((millis() - lastUpdate) > interval) {
 connectedLiam(); }
