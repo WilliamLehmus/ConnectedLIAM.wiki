@@ -25,7 +25,7 @@ PARTS STORE: microcutter.se
 5) If you don't already know how to add support for NODE-MCU follow this guide:
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 
-##Connections:##
+##Connections:
 1) NODE-MCU TX -> Morgan Shield Bluetooth RX
 2) NODE-MCU RX -> Morgan shield Bluetooth TX
 3) NODE-MCU GND -> Morgan shield GND.
