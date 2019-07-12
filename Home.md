@@ -41,7 +41,11 @@ States are the different activites of Liam. There are six of them, for instance:
 
 For instance, when you search for state you will find lines like: 
 `Switch(state) {`
+
   `case MOWING: `
+
    `mowerData.activity = state; //<--- You need to assign the state everytime the state in the original code changes `
+
    `doMowing(); `
+
    `break;`
