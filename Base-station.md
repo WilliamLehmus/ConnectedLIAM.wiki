@@ -3,9 +3,9 @@ Replace whatever microcontroller you currently have in your base station with a 
 Connect D1 and D2 on NODE-MCU to the motordriver as shown in the image and change the wifi details in the 
 basestation arduino file and upload it. 
 The L298n motor shield have three ports on the power section. 
-L298n GND - NODE-MCU GND and also power supply GND. 
-L298n 5v out (middle connection - NODE-MCU Vin
-L298n In - Connect your power supply to the base station here.
+1) L298n GND - NODE-MCU GND and also power supply GND. 
+2) L298n 5v out (middle connection - NODE-MCU Vin
+3) L298n In - Connect your power supply to the base station here.
 
 
 ![ESP Base station](https://i.postimg.cc/fyqS5nc0/ESP-Basestation.jpg)
