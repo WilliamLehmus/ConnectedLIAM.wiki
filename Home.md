@@ -36,18 +36,22 @@ A lot of effort has been put in to making this mod as simple as possible to add 
 Look in ESPcoms.ino file and follow the instructions. You need to copy some variables to global variable space
 and to void loop and also add some lines for reading the state of Liam. 
 
-Search for all instances of 'state' in all files through arduino IDE and add this line below all. 
-mowerData.activity = state; 
-States are the different activites of Liam. There are six of them, for instance: MOWING, LOOKING FOR BWF, DOCKING, CHARGIN etc.. To correctly make ConnectedLiam report the different states you need to fetch the states wherever they change in the original code.
 
-For instance, when you search for state you will find lines like:
 
-`Switch(state) {`
+_---- THIS PART IS OUTDATED DUE TO NEW INFO, KEEPING IT HERE UNTIL CONFIRMED NEW METHOD WORKS----_
+_Search for all instances of 'state' in all files through arduino IDE and add this line below all. _
+_mowerData.activity = state; _
+_States are the different activites of Liam. There are six of them, for instance: MOWING, LOOKING FOR BWF, DOCKING, CHARGIN etc.. To correctly make ConnectedLiam report the different states you need to fetch the states wherever they change in the original code._
 
-  `case MOWING: `
+_For instance, when you search for state you will find lines like:_
 
-   `mowerData.activity = state; //<--You need to assign the state everytime the state in the code changes `
+_`Switch(state) {`_
 
-   `doMowing(); `
+  _`case MOWING: `_
 
-   `break;`
+   _`mowerData.activity = state; //<--You need to assign the state everytime the state in the code changes `_
+
+   _`doMowing(); `_
+
+   _`break;`_
+_------------------------------------------------------------------------------------------_
