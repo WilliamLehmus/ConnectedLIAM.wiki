@@ -31,7 +31,7 @@ https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 3) NODE-MCU GND -> Morgan shield GND.
 
 ## Modifications to original LIAM Code:
-A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
+A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code is necessary.
 
 Look in ESPcoms.ino file and follow the instructions. You need to copy some variables to global variable space
 and to void loop. I'm using a serial speed of 115200 baud. Make sure to change this in Void Setup in Liam.ino
