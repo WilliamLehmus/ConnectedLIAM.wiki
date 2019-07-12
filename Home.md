@@ -13,7 +13,7 @@ This is a addon to Liam diy lawnmower found at:
 
 ### Parts needed:
 1) a working Liam DIY Lawnmower running the original Liam Code on an arduino. This addon has been tested with the latest version 5.4
-2) A Node-MCU microcontroller.
+2) A Node-MCU microcontroller. It´s a 3v microcontroller that is 5v tolerant which makes it easy to connect to an arduino
 3) male to female dupont cables (standard arduino cables..)
 
 ## Software needed:
