@@ -39,7 +39,8 @@ Search for all instances of 'state' in all files through arduino IDE and add thi
 mowerData.activity = state; 
 States are the different activites of Liam. There are six of them, for instance: MOWING, LOOKING FOR BWF, DOCKING, CHARGIN etc.. To correctly make ConnectedLiam report the different states you need to fetch the states wherever they change in the original code.
 
-For instance, when you search for state you will find lines like: \n
+For instance, when you search for state you will find lines like:
+
 `Switch(state) {`
 
   `case MOWING: `
