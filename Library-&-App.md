@@ -10,5 +10,5 @@ connect the base station as well. The arduino code is already configured for the
 feel free to change the code as you need. 
 
 You only need to set up the virtual channels (named V1-V256) that you are going to use. 
-Add modules in the phone app corresponding the image below.
+Add modules in the phone app corresponding the image below. Mind the terminal at V42 at the bottom of the image.
 ![](https://i.postimg.cc/bvvHhhgd/BLYNK.jpg)
