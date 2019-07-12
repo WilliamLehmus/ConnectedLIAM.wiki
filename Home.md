@@ -44,7 +44,7 @@ For instance, when you search for state you will find lines like:
 
   `case MOWING: `
 
-   `mowerData.activity = state; //<--- You need to assign the state everytime the state in the original code changes `
+   `mowerData.activity = state; //<--You need to assign the state everytime the state in the code changes `
 
    `doMowing(); `
 
