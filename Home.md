@@ -34,24 +34,4 @@ https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code are necessary.
 
 Look in ESPcoms.ino file and follow the instructions. You need to copy some variables to global variable space
-and to void loop and also add some lines for reading the state of Liam. 
-
-
-
-_---- THIS PART IS OUTDATED DUE TO NEW INFO, KEEPING IT HERE UNTIL CONFIRMED NEW METHOD WORKS----_
-_Search for all instances of 'state' in all files through arduino IDE and add this line below all. _
-_mowerData.activity = state; _
-_States are the different activites of Liam. There are six of them, for instance: MOWING, LOOKING FOR BWF, DOCKING, CHARGIN etc.. To correctly make ConnectedLiam report the different states you need to fetch the states wherever they change in the original code._
-
-_For instance, when you search for state you will find lines like:_
-
-_`Switch(state) {`_
-
-  _`case MOWING: `_
-
-   _`mowerData.activity = state; //<--You need to assign the state everytime the state in the code changes `_
-
-   _`doMowing(); `_
-
-   _`break;`_
-_------------------------------------------------------------------------------------------_
+and to void loop. I'm using a serial speed of 115200 baud. Make sure to change this in Void Setup in Liam.ino
