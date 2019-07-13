@@ -7,5 +7,7 @@ The L298n motor shield have three ports on the power section.
 2) L298n 5v out (middle connection - NODE-MCU Vin
 3) L298n In - Connect your power supply to the base station here.
 
+The configuration of the Blynk phone app is done in the same way as for the lawnmower. 
+Just add the relevant modules and channels.
 
 ![ESP Base station](https://i.postimg.cc/fyqS5nc0/ESP-Basestation.jpg)
