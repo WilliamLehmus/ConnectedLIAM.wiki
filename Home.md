@@ -21,17 +21,22 @@ This is a addon to Liam diy lawnmower found at:
 2) BLYNK phone app
 3) If you don't already know how to add support for NODE-MCU follow this guide:
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
-4) ESPcoms.ino. Put this in your Liam folder.
+4) ESPcoms.ino. Put this in your Liam folder and follow the instructions in the file.
 5) Liam_ESP_addon.ino. Change the wifi details and add your Blynk token and then upload this to your ESP
 
 
 ## Connections:
-1) NODE-MCU TX -> Morgan Shield Bluetooth RX
+1) NODE-MCU TX -> Morgan Shield Bluetooth RX (Optional right now as communication is one way, this will prob change)
 2) NODE-MCU RX -> Morgan shield Bluetooth TX
 3) NODE-MCU GND -> Morgan shield GND.
 
+You will need to disconnect the NODE-MCU TX -> Morgan Shield Bluetooth RX everytime you upload a new code. This is
+due to that Arduino UNO only has one channel for serial communication.
+The serial port works very much like a phone line, you'll get the busy tone if you try to call someone that is already on the phone, in this case if you have the ESP connected through serial your computer will get the busy tone from the arduino when trying to upload.
+
 ## Modifications to original LIAM Code:
-A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected some modifications to the code is necessary.
+A lot of effort has been put in to making this mod as simple as possible to add but since LIAM was never meant to be connected so some modifications to the code is necessary.
 
 Look in ESPcoms.ino file and follow the instructions. You need to copy some variables to global variable space
-and to void loop. I'm using a serial speed of 115200 baud. Make sure to change this in Void Setup in Liam.ino
+and to void loop. Don't copy it all, only the indicated stuff in the file. I'm using a serial speed of 115200 baud. Make sure to change this in Void Setup in Liam.ino
+
