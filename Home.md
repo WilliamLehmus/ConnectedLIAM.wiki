@@ -8,6 +8,7 @@ What is this mod?
 * Wifi connectivity and remote control to your Liam DIY Lawnmower
 * Remote monitoring of activity, battery voltage, wifi RSSI, inside/outside the cable 
 * Remote terminal from phone app
+* Easy remote debugging. No need to connect to computer.
 * Order your liam to cut your lawn or go to base station
 * REST API for integration with Home assistant or third party software
 * Remote on/off of BWF driver
