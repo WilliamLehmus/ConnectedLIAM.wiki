@@ -4,7 +4,16 @@ This wiki explains how to connect your LIAM diy lawnmower using wifi and a IoT p
 There are two parts. If you only want to connect your lawnmower you only need to follow the guide for LIAM. 
 If you also want to connect your base station you have to follow that guide as well.
 
-Addon to LIAM diy lawnmower which adds wifi connectivity, remote monitoring and control. I´ve also created an additional mod that adds wifi to the base station for remote monitoring and control
+What is this mod? 
+* Wifi connectivity and remote control to your Liam DIY Lawnmower
+* Remote monitoring of activity, battery voltage, wifi RSSI, inside/outside the cable 
+* Remote terminal from phone app
+* Order your liam to cut your lawn or go to base station
+* REST API for integration with Home assistant or third party software
+* Remote on/off of BWF driver
+* ---PLANNED--- Rainsensor for base station. Lawnmower automatically goes home and docks if it rains
+* ---PLANNED--- Automatically turns of charging contacts when mower is out mowing or not in use.
+* ---PLANNED--- Periodically checks cable integrity and notifies if cable is broken
 
 This is a addon to Liam diy lawnmower found at: 
 1) GITHUB: https://github.com/sm6yvr/liam 
