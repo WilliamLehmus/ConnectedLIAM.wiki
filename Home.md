@@ -29,6 +29,7 @@ https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 1) NODE-MCU TX -> Morgan Shield Bluetooth RX (Optional right now as communication is one way, this will prob change)
 2) NODE-MCU RX -> Morgan shield Bluetooth TX
 3) NODE-MCU GND -> Morgan shield GND.
+4) Arduino any +5v coming out from the morgan shield to NODE-MCU Vin
 
 You will need to disconnect the NODE-MCU TX -> Morgan Shield Bluetooth RX everytime you upload a new code. This is
 due to that Arduino UNO only has one channel for serial communication.
