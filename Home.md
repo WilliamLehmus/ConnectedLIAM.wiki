@@ -29,7 +29,7 @@ This is a addon to Liam diy lawnmower found at:
 ## Software needed:
 1) BLYNK arduino library (Found in library manager in Arduino IDE)
 2) BLYNK phone app
-3) If you don't already know how to add support for NODE-MCU follow this guide:
+3) If you don't already know how to add support for NODE-MCU in Arduino IDE follow this guide:
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
 4) ESPcoms.ino. Put this in your Liam folder and follow the instructions in the file.
 5) Liam_ESP_addon.ino. Change the wifi details and add your Blynk token and then upload this to your ESP
