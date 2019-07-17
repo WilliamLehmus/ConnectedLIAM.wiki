@@ -1,6 +1,6 @@
 
 ### How to connect the NODE-MCU to Arduino.
-Node-MCU TX -> Arduino Morganshield Bluetooth pin RX
+Node-MCU TX -> Arduino Morganshield Bluetooth pin RX <br>
 Node-MCU RX -> Arduino Morganshield Bluetooth pin TX
 Node-MCU GND -> any Arduino Morganshield GND
 NODE-MCU Vin -> Any +5v from MorganShield
