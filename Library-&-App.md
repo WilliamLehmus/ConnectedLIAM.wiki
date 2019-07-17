@@ -9,12 +9,8 @@ Install the blynk app and add modules for either Liam only or also for the base 
 connect the base station as well. The arduino code is already configured for the channels shown in the image below, but
 feel free to change the code as you need. 
 
-You only need to set up the virtual channels (named V1-V256) that you are going to use. 
-Add modules in the phone app corresponding the image below. Mind the terminal at V42 at the bottom of the image.
-![](https://i.postimg.cc/bvvHhhgd/BLYNK.jpg)
 
-
-### ***NEW: QUICK IMPORT INTO APP***
+### ***QUICK IMPORT THE ConnectedLIAM PROJECT INTO BLYNK***
 Open your blynk app and click the QR Image icon
 ![](https://imgshare.io/images/2019/07/17/Screenshot_20190717_180000.jpg)
 
