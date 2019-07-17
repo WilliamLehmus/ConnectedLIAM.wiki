@@ -11,9 +11,9 @@ What is this mod?
 * Order your liam to cut your lawn or go to base station
 * REST API for integration with Home assistant or third party software
 * Remote on/off of BWF driver
-* ---PLANNED--- Rainsensor for base station. Lawnmower automatically goes home and docks if it rains
-* ---PLANNED--- Automatically turns of charging contacts when mower is out mowing or not in use.
-* ---PLANNED--- Periodically checks cable integrity and notifies if cable is broken
+* --PLANNED-- Rainsensor in base station. Lawnmower automatically docks if it rains
+* --PLANNED-- Automatically turns of charging contacts when mower is out mowing
+* --PLANNED-- Periodically checks cable integrity and notifies if cable is broken
 
 This is a addon to Liam diy lawnmower found at: 
 1) GITHUB: https://github.com/sm6yvr/liam 
