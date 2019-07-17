@@ -12,16 +12,16 @@ feel free to change the code as you need.
 
 ### ***QUICK IMPORT THE ConnectedLIAM PROJECT INTO BLYNK***
 Open your blynk app and click the QR Image icon
-<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180000.jpg" width="250">
+<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180000.jpg" width="250"> <br>
 
 Scan this QR code
-<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_175719.jpg" width="250">
+<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_175719.jpg" width="250"> <br>
 
 The project is now imported and you should have registred a Blynk token to the mail you used when you
 registred. If you haven't recieved a Blynk token you can click the cog icon and then have it mailed to you.
-<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180322.jpg" width="250">
+<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180322.jpg" width="250"> <br>
 
-<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180228.jpg" width="250">
+<img src="https://imgshare.io/images/2019/07/17/Screenshot_20190717_180228.jpg" width="250"> <br>
 To **run the app, click the PLAY button** in the top right corner. 
 
 Learn more about blynk here:
